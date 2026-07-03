@@ -1,0 +1,25 @@
+## .NET build outputs
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+*.user
+*.suo
+
+## Rider / VS
+.idea/
+.vs/
+.vscode/
+
+## NuGet
+*.nupkg
+packages/
+.nuget/
+
+## Test / coverage
+[Tt]est[Rr]esults/
+coverage/
+*.log
+
+## Env
+.env
